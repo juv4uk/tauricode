@@ -205,7 +205,7 @@ Original OpenCode project: [anomalyco/opencode](https://github.com/anomalyco/ope
 
 Copyright and license notices from upstream code must be preserved
 where required. `LICENSE` contains the upstream OpenCode MIT notice.
-`LICENSE-WSM` contains Waldemar Sydiy M's MIT notice for original WSM work.
+`LICENSE-WSM` contains the canonical five-sentence VOLNOST text for the original WSM-owned scope recorded in `NOTICE`.
 `NOTICE` records the verified scope and the rule for mixed/unaudited files.
 
 ## Ліцензія та атрибуція
@@ -216,10 +216,13 @@ OpenCode, а оригінальні компоненти WSM/Tauricode позн�
 
 - `LICENSE` — upstream MIT notice OpenCode; він не видаляється з похідних
   частин.
-- `LICENSE-WSM` — MIT notice Waldemar Sydiy M для оригінальної роботи WSM.
+- `LICENSE-WSM` — канонічний п'ятиреченнєвий текст ВОЛЬНОСТІ для підтвердженої оригінальної роботи WSM у межах, зазначених у `NOTICE`.
 - `NOTICE` — перевірений scope, provenance boundary і правило для змішаних або
   ще не перевірених файлів.
 
 Локальний commit не робить upstream-файл повністю власним. Власна ліцензія
 застосовується лише до оригінального внеску; сторонні компоненти зберігають
 свої copyright та умови.
+
+
+The original WSM layer is governed by the short ethical VOLNOST text: freedom to use, study, modify and create anew; respect for others' freedom; refusal to turn freedom into domination over future recipients; and a preference for leaving more possibilities and less dependency. Its ethical clarity and brevity are strengths, not a claim that it has every clause found in standard software licences. See [the full scope and agent policy](https://github.com/juv4uk/pravda/blob/master/VOLNOST-POLICY.md). Upstream OpenCode and all dependencies keep their own terms.
