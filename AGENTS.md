@@ -314,4 +314,3 @@ guix shell -m manifest.scm --pure -- bash scripts/env-check.sh
 Продовжуйте. Я поруч.
 
 — Власник
-
