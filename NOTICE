@@ -17,7 +17,7 @@ packages/http-recorder/LICENSE і packages/ui/LICENSE, також зберіга
 2. Original WSM/Tauricode work / Оригінальна робота WSM/Tauricode
 
 Original code written for the WSM ecosystem is Copyright (c) 2026 Waldemar
-Sydiy M and is licensed under the MIT terms in LICENSE-WSM. The following
+Sydiy M and is licensed under the five-sentence VOLNOST text in LICENSE-WSM. The following
 current directory-level scopes were verified as additions absent from the
 upstream branch and introduced in the juv4uk Tauricode history:
 
@@ -25,7 +25,7 @@ upstream branch and introduced in the juv4uk Tauricode history:
 - packages/desktop-tauri/
 
 Оригінальний код, написаний для екосистеми WSM, має Copyright (c) 2026
-Waldemar Sydiy M і ліцензується за MIT-умовами з LICENSE-WSM. Наведені вище
+Waldemar Sydiy M і поширюється за п'ятиреченнєвим текстом ВОЛЬНОСТІ з LICENSE-WSM. Наведені вище
 директорії перевірено як додані в історії juv4uk Tauricode й відсутні в
 upstream-гілці.
 
