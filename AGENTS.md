@@ -314,3 +314,11 @@ guix shell -m manifest.scm --pure -- bash scripts/env-check.sh
 Продовжуйте. Я поруч.
 
 — Власник
+
+
+<!-- VOLNOST-PROVENANCE-EXCEPTION:BEGIN -->
+## Ліцензійний виняток цього репозиторію — НЕ ВОЛЬНІСТЬ для всього дерева
+
+Цей репозиторій має змішане upstream-походження. Кореневий `LICENSE` — MIT для OpenCode-derived upstream; оригінальний шар WSM має лише той окремий режим, який зафіксовано в `NOTICE` (GPLv3 у визначеному ним scope). **Не замінюй MIT на ВОЛЬНІСТЬ, не став LicenseRef-Volnist на upstream-файли й не оголошуй весь репозиторій ВОЛЬНІСТЮ.** Зберігай upstream copyright, LICENSE, notices та provenance. Звіряй точний файл/каталог із `NOTICE` перед кожною зміною або перенесенням.
+<!-- VOLNOST-PROVENANCE-EXCEPTION:END -->
+
