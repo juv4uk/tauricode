@@ -315,8 +315,8 @@ guix shell -m manifest.scm --pure -- bash scripts/env-check.sh
 
 — Власник
 
-
 <!-- OWNER-DEFAULT-BRANCH-FIRST:BEGIN -->
+
 # ОБОВ'ЯЗКОВО: працювати безпосередньо в основній гілці
 
 **Звичайний і постійний режим роботи — безпосередньо в основній (default) гілці цього репозиторію.** Спершу перевір фактичну назву default branch у хостингу: це може бути `main`, `master`, `dev` або інша назва. Не вважай, що в кожному репозиторії вона зветься `main`.
@@ -329,5 +329,5 @@ guix shell -m manifest.scm --pure -- bash scripts/env-check.sh
 - Після задачі перевір, що результат є в основній гілці й не залишилося створеної для неї тимчасової гілки.
 
 Повна міжрепозиторна політика: [BRANCH-WORKFLOW.md](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/BRANCH-WORKFLOW.md). У разі конфлікту з давнішими загальними правилами про короткі робочі гілки цей пізніший припис власника має пріоритет.
-<!-- OWNER-DEFAULT-BRANCH-FIRST:END -->
 
+<!-- OWNER-DEFAULT-BRANCH-FIRST:END -->
