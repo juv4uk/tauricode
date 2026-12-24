@@ -86,7 +86,9 @@ jobs:
       matrix:
         settings:
           - name: linux
-            host: ubuntu-latest
+            # Playwright 1.59.1 does not ship a Chromium build for Ubuntu 26.04.
+            # Keep this browser job on the supported Ubuntu 24.04 runner.
+            host: ubuntu-24.04
           - name: windows
             host: windows-latest
     runs-on: ${{ matrix.settings.host }}
