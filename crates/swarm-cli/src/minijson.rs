@@ -171,6 +171,11 @@ fn string(b: &[char], i: &mut usize) -> Result<Json, String> {
                     Some('b') => out.push('\u{8}'),
                     Some('f') => out.push('\u{c}'),
                     Some('u') => {
+                        // Після \u мусять стояти чотири hex-літери. Обірваний
+                        // рядок — це помилка, а не паніка на зрізі.
+                        if *i + 5 > b.len() {
+                            return Err("unexpected end of \\u escape".into());
+                        }
                         let hex: String = b[*i + 1..*i + 5].iter().collect();
                         let cp = u32::from_str_radix(&hex, 16).map_err(|_| "bad \\u escape")?;
                         out.push(char::from_u32(cp).unwrap_or('\u{fffd}'));
@@ -228,6 +233,14 @@ mod tests {
         assert!(parse("[1,]").is_err());
         assert!(parse("{} trailing").is_err());
         assert!(parse("{'a':1}").is_err());
+    }
+
+    #[test]
+    fn truncated_unicode_escape_is_error_not_panic() {
+        for text in [r#""\u""#, r#""\u1""#, r#""\u12""#, r#""\u123""#] {
+            assert!(parse(text).is_err(), "мало б бути помилкою: {text}");
+        }
+        assert!(parse(r#""\u041f""#).is_ok());
     }
 
     #[test]
