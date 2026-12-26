@@ -56,9 +56,8 @@ export namespace RipgrepBinary {
         const dir = yield* fs.makeTempDirectoryScoped({ directory: Global.Path.bin, prefix: "ripgrep-" })
 
         if (config.extension === "zip") {
-          // Windows ships tar.exe with ZIP support. Prefer it over starting PowerShell
-          // for every layer build; keep PowerShell for environments without tar.
-          const tar = yield* Effect.sync(() => which("tar.exe") ?? which("tar"))
+          // Use the native Windows tar.exe when available; otherwise fall back to PowerShell.
+          const tar = yield* Effect.sync(() => which("tar.exe"))
           if (tar) {
             const result = yield* run(tar, ["-xf", archive, "-C", dir])
             if (result.code !== 0)
