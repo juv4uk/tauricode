@@ -65,8 +65,7 @@ export namespace RipgrepBinary {
                 result.stderr.trim() || result.stdout.trim() || `ripgrep extraction failed with code ${result.code}`,
               )
           } else {
-            const shell =
-              (yield* Effect.sync(() => which("powershell.exe") ?? which("pwsh.exe"))) ?? "powershell.exe"
+            const shell = (yield* Effect.sync(() => which("powershell.exe") ?? which("pwsh.exe"))) ?? "powershell.exe"
             const result = yield* run(shell, [
               "-NoProfile",
               "-NonInteractive",
