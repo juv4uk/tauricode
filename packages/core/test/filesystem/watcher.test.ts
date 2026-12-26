@@ -19,8 +19,7 @@ const runWatcherOnCI = process.env.OPENCODE_RUN_FILEWATCHER_TESTS === "true"
 if (runWatcherOnCI && !Watcher.hasNativeBinding()) {
   throw new Error("OPENCODE_RUN_FILEWATCHER_TESTS=true but the native @parcel/watcher binding is unavailable")
 }
-const describeWatcher =
-  Watcher.hasNativeBinding() && (!process.env.CI || runWatcherOnCI) ? describe : describe.skip
+const describeWatcher = Watcher.hasNativeBinding() && (!process.env.CI || runWatcherOnCI) ? describe : describe.skip
 
 type WatcherEvent = { file: string; event: "add" | "change" | "unlink" }
 
