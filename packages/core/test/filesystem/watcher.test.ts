@@ -15,7 +15,12 @@ import { location } from "../fixture/location"
 import { tmpdir } from "../fixture/tmpdir"
 import { testEffect } from "../lib/effect"
 
-const describeWatcher = Watcher.hasNativeBinding() && !process.env.CI ? describe : describe.skip
+const runWatcherOnCI = process.env.OPENCODE_RUN_FILEWATCHER_TESTS === "true"
+if (runWatcherOnCI && !Watcher.hasNativeBinding()) {
+  throw new Error("OPENCODE_RUN_FILEWATCHER_TESTS=true but the native @parcel/watcher binding is unavailable")
+}
+const describeWatcher =
+  Watcher.hasNativeBinding() && (!process.env.CI || runWatcherOnCI) ? describe : describe.skip
 
 type WatcherEvent = { file: string; event: "add" | "change" | "unlink" }
 
